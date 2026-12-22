@@ -1,14 +1,16 @@
 # 👋 Hi, I'm Giri Chowdari Vemana
 
-### 🚀 Backend Developer | AI/ML Engineer | GenAI Enthusiast
+### 🚀 AI & Full-Stack Engineer | FastAPI • Django • React • LangChain
 
 *Building scalable backend systems, intelligent automation workflows, and AI-powered applications that solve real-world engineering problems.*
+
+### 🟢 Open to full-time roles and freelance/contract work
 
 ---
 
 ## 🚀 About Me
 
-I'm a Computer Science and Engineering student with hands-on experience developing backend applications, AI-powered systems, and automation solutions.
+B.Tech Computer Science graduate (2026) with hands-on experience developing backend applications, AI-powered systems, and automation solutions — through three internships (Fullstack, Python Backend, Frontend) and a Forward Deployed Engineer role building Zoho Catalyst apps and CRM migrations for production clients.
 
 My interests lie at the intersection of:
 
@@ -158,18 +160,48 @@ Python • FastAPI • LangChain • Claude API • OpenAI API
 
 ---
 
+## 🕵️ Founder Agent — Multi-Agent DLP & Risk Triage Demo
+
+Multi-agent system that triages Gmail (OAuth-integrated) for data-loss-prevention and oversharing risk, plus a personal job-application tracker agent.
+
+### Tech Stack
+
+Python • LangChain • Zoho Catalyst AppSail • Gmail OAuth
+
+### Repository
+
+➡️ https://github.com/GiriCHOWDARI/founderagent
+
+---
+
+## 📄 DocEdit — Collaborative Document Editor
+
+Real-time collaborative document editor built on Zoho Catalyst AppSail.
+
+### Tech Stack
+
+React • Zoho Catalyst • Real-time sync
+
+### Repository
+
+➡️ https://github.com/GiriCHOWDARI/docedit
+
+---
+
 # 💼 Professional Experience
 
-### Backend & AI Engineering Internships
+**Forward Deployed Engineer — Varthak Technologies (Zoho Premium Partner)** · Aug–Dec 2026
+Built the public website and Zoho Catalyst backend for a knitwear manufacturing client (Kloud Knit Mill), including its CRM migration to Zoho Catalyst, then supported Zoho Creator application work.
 
-Contributed to remote engineering projects focused on backend development, AI-powered applications, and automation systems.
+**Fullstack Developer — Ceeras** · **Python Backend Developer — SYNXA IT** · **Frontend Developer — Edunet Foundation (IBM SkillsBuild)**
+Three internships spanning backend APIs, AI-powered systems, and frontend development, plus 2–3 paid freelance client projects during college.
 
 #### Key Contributions
 
 * Developed REST APIs using FastAPI and Django
 * Integrated LLM APIs into production workflows
 * Built automation pipelines and data-driven solutions
-* Worked on cloud-hosted application deployments
+* Worked on cloud-hosted application deployments (AWS, Zoho Catalyst)
 * Delivered maintainable, well-documented code
 * Collaborated in distributed remote teams
 
@@ -216,6 +248,8 @@ https://github.com/GiriCHOWDARI
 
 📧 Email
 [vemanagirichowdari@gmail.com](mailto:vemanagirichowdari@gmail.com)
+
+📂 HackerRank: https://www.hackerrank.com/profile/vemanagirichowd1 · Kaggle: https://www.kaggle.com/girichowdarivemana
 
 ---
 
